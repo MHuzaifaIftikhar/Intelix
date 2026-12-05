@@ -1,0 +1,16 @@
+{
+  "protected_files": {
+    "ai_scoring.py": "48e6ed7be062532e56d2fe35351e7c15d26e9b185f2b041aeb6305ad22479d4e",
+    "app.py": "b49c4338f165cc6866f5bfb856cbdc70b751a634718b025602f5d0d7677daec1",
+    "config.py": "fb44ec0e21f44cbfa6349fac264560bd8b2816cc1afdd6bbff7482ab92a03262",
+    "email_automation/outreach_engine.py": "266d96a0c7443679c159ce80496a21d5f0d3d69dcb6d372d286e51bf5f33c6ce",
+    "email_automation/pitch_generator.py": "6fc959863adf34cb43ca7bc2c3fe9a02ad9f73b2f65d788bbac105e9bf33d1f1",
+    "email_automation/smtp_dispatcher.py": "43e8827b83061f46da085691313a88d07f720ca2516dc40f58f935cfdf9092a4",
+    "gateway_client.py": "86360681f8616bf1ecaa7ef6908b6309810765d238591cd0c74c567da028f6d0",
+    "models.py": "7638808df24b0e6af4409887e3fb9858a9f62fc207fb9388d2332f47bb62502e",
+    "security_guard.py": "2263a69a7aac95a448ea474102bfbc68abad6c3b17ae6640528955b585cfa55e",
+    "verifier.py": "da13d34e6941de3fc9eb3fa7bcb803fe95a4b87b3dbdf0178d4499e84bd51d36"
+  },
+  "schema": "verilead-integrity-v1",
+  "seal": "a0042a83a04a734bdf36fd57966e8ff972107f8f5784b2039ab8be5df4fceb73"
+}

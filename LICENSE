@@ -1,0 +1,31 @@
+﻿PROPRIETARY HACKATHON EVALUATION LICENSE â€” ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Intelix Authors. All Rights Reserved.
+
+1. GRANT OF LIMITED EVALUATION PERMISSION
+Permission is hereby granted, free of charge, solely to official organizers,
+mentors, and appointed judges of the hackathon in which this repository was
+submitted, to view, execute, and evaluate this software strictly for the
+purpose of judging the submission during the official competition window.
+
+2. STRICT PROHIBITIONS
+Except as expressly permitted in Section 1, NO person, organization, or entity
+is permitted to:
+  (a) Copy, clone for commercial use, distribute, sublicense, sell, or host
+      any portion of this software or its architecture;
+  (b) Reverse engineer, decompile, disassemble, attach runtime debuggers/tracers
+      to, tamper with integrity manifests of, or bypass any technical security
+      lock or quota control implemented in this software;
+  (c) Create derivative works or incorporate any source code, prompts, schemas,
+      or verification logic into another product or service without prior
+      written consent from the copyright holders.
+
+3. OWNERSHIP OF INTELLECTUAL PROPERTY
+All title, ownership rights, trade secrets, and intellectual property rights in
+and to this software and its upstream resolution engine remain the sole and
+exclusive property of the authors.
+
+4. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY OR FITNESS
+FOR A PARTICULAR PURPOSE.

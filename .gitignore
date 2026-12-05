@@ -1,0 +1,43 @@
+# Environment & Secrets (NEVER COMMIT)
+.env
+.env.*
+!.env.example
+mailboxes.json
+!mailboxes.example.json
+credentials.json
+*credentials*
+*Credentials*
+*secret*
+*.pem
+*.key
+
+# Browser Sessions & Cookies
+*session*.json
+storage_state*.json
+
+# Lead Data & PII Exports
+*.csv
+*.csv.bak
+*.outbox/
+
+# Python / Build Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.c
+build/
+dist/
+dist_protected/
+.venv/
+venv/
+.pytest_cache/
+.claude/
+Intelix_Pitch_Deck_Source.md
+debug.log
+
+# Frontend build tooling
+node_modules/
+frontend/node_modules/
+.outreach/

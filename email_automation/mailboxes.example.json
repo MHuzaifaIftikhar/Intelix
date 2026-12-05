@@ -1,0 +1,25 @@
+{
+  "smtp_host": "smtp.hostinger.com",
+  "smtp_port": 465,
+  "imap_host": "imap.hostinger.com",
+  "imap_port": 993,
+  "use_ssl": true,
+  "senders": [
+    {
+      "name": "Alex",
+      "email": "alex@yourdomain.com",
+      "password": "YOUR_PASSWORD_HERE"
+    },
+    {
+      "name": "Jordan",
+      "email": "jordan@yourdomain.com",
+      "password": "YOUR_PASSWORD_HERE"
+    }
+  ],
+  "default_sender": {
+    "name": "Alex",
+    "email": "alex@yourdomain.com",
+    "password": "YOUR_PASSWORD_HERE",
+    "from_name": "Alex | VeriLead Digital"
+  }
+}
